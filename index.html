@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Sam - Full Stack Developer & Designer</title>
+    <meta name="description" content="San Sam's portfolio - Full Stack Developer & UI/UX Designer crafting digital experiences that matter">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Sangoyoyiwa Samuel</a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-page="home">
+                   <li class="fas fa-home"></li>
+                    <span>Home</span>
+                </a>
+                <a href="#about" class="nav-link" data-page="about">
+                    <span class="nav-icon">👤</span>
+                    <span>About</span>
+                </a>
+                <a href="#projects" class="nav-link" data-page="projects">
+                    <span class="nav-icon">📁</span>
+                    <span>Projects</span>
+                </a>
+                <a href="#contact" class="nav-link" data-page="contact">
+                    <span class="nav-icon">✉️</span>
+                    <span>Contact</span>
+                </a>
+            </div>
+            <div class="nav-mobile">
+                <a href="#home" class="nav-mobile-link active" data-page="home">🏠</a>
+                <a href="#about" class="nav-mobile-link" data-page="about">👤</a>
+                <a href="#projects" class="nav-mobile-link" data-page="projects">📁</a>
+                <a href="#contact" class="nav-mobile-link" data-page="contact">✉️</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="profile-image">
+                        <img src="sam.jpg" alt="San Sam" />
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Sangoyoyiwa Samuel</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Full-Stack Developer & UI/UX Designer crafting digital experiences that matter
+                    </p>
+                    
+                    <p class="hero-description">
+                        I specialize in creating modern web applications with clean code and beautiful interfaces. 
+                        Passionate about turning ideas into reality through technology.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" data-page="projects">
+                            View My Work
+                            <span class="btn-icon">→</span>
+                        </a>
+                        <button class="btn btn-secondary">
+                            <span class="btn-icon">⬇</span>
+                            Download CV
+                        </button>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://facebook.com/sangoyoyiwa.samuel" class="social-link">
+                            <li class="fab fa-facebook" target="_blank"></li>
+                        </a>
+                        <a href="https://wa.me/+2347043908003" class="social-link">
+                           <li class="fab fa-whatsapp" target="_blank"></li>
+                        </a>
+                        <a href="https://linkedin.com/in/sangoyoyiwa-samuel" class="social-link">
+                           <li class="fab fa-linkedin" target="_blank"></li>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">1+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">7+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">
+                        About <span class="gradient-text">Me</span>
+                    </h1>
+                    <p class="page-subtitle">
+                        Passionate developer with a love for creating digital experiences that make a difference
+                    </p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" alt="About San Sam" />
+                    </div>
+                    
+                    <div class="about-text">
+                        <h2>My Journey</h2>
+                        <p>
+                            I'm a passionate full-stack developer with over 3 years of experience in creating 
+                            digital solutions that combine functionality with beautiful design. My journey started 
+                            with curiosity about how things work on the web, and it has evolved into a career 
+                            dedicated to crafting exceptional user experiences.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me exploring new technologies, contributing to 
+                            open-source projects, or sharing knowledge with the developer community. I believe 
+                            in continuous learning and staying up-to-date with the latest industry trends.
+                        </p>
+                        <div class="traits">
+                            <span class="trait">Problem Solver</span>
+                            <span class="trait">Team Player</span>
+                            <span class="trait">Creative Thinker</span>
+                            <span class="trait">Detail Oriented</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-section">
+                    <h2 class="section-title">What I Do</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">💻</div>
+                            <h3>Web Development</h3>
+                            <p>Building responsive and performant web applications using modern technologies.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Designing intuitive and beautiful user interfaces with great user experience.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">⚙️</div>
+                            <h3>Backend Development</h3>
+                            <p>Creating robust server-side applications and APIs for scalable solutions.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📱</div>
+                            <h3>Mobile Development</h3>
+                            <p>Developing cross-platform mobile applications for iOS and Android.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="skills-grid">
+                        <div class="skill-group">
+                            <h3>Frontend</h3>
+                            <ul>
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Tailwind CSS</li>
+                                <li>Next.js</li>
+                                <li>Vue.js</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Backend</h3>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Python</li>
+                                <li>PostgreSQL</li>
+                                <li>MongoDB</li>
+                                <li>Express</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Tools</h3>
+                            <ul>
+                                <li>Git</li>
+                                <li>Docker</li>
+                                <li>AWS</li>
+                                <li>Figma</li>
+                                <li>VS Code</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Design</h3>
+                            <ul>
+                                <li>UI/UX Design</li>
+                                <li>Responsive Design</li>
+                                <li>Prototyping</li>
+                                <li>Wireframing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Page -->
+        <section id="projects" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">
+                        My <span class="gradient-text">Projects</span>
+                    </h1>
+                    <p class="page-subtitle">
+                        A showcase of my recent work and personal projects
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/34577/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=600" alt="E-Commerce Platform" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>E-Commerce Platform</h3>
+                                <span class="project-date">📅 Dec 2024</span>
+                            </div>
+                            <p>A full-stack e-commerce solution with user authentication, payment processing, and admin dashboard.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Task Management App" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Task Management App</h3>
+                                <span class="project-date">📅 Nov 2024</span>
+                            </div>
+                            <p>A collaborative project management tool with real-time updates and team collaboration features.</p>
+                            <div class="project-tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">WebSocket</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Weather Dashboard" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Weather Dashboard</h3>
+                                <span class="project-date">📅 Oct 2024</span>
+                            </div>
+                            <p>A beautiful weather application with location-based forecasts and interactive maps.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">API Integration</span>
+                                <span class="tag">Charts</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Portfolio Website" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Portfolio Website</h3>
+                                <span class="project-date">📅 Sep 2024</span>
+                            </div>
+                            <p>A responsive portfolio website showcasing my work and skills with smooth animations.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">Framer Motion</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Social Media App" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Social Media App</h3>
+                                <span class="project-date">📅 Aug 2024</span>
+                            </div>
+                            <p>A social networking platform with real-time messaging and content sharing capabilities.</p>
+                            <div class="project-tags">
+                                <span class="tag">Next.js</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Socket.io</span>
+                                <span class="tag">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Learning Management System" />
+                            <div class="project-overlay">
+                                <a href="#" class="project-link">📱</a>
+                                <a href="#" class="project-link">🔗</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Learning Management System</h3>
+                                <span class="project-date">📅 Jul 2024</span>
+                            </div>
+                            <p>An educational platform with course management, video streaming, and progress tracking.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Video.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projects-footer">
+                    <p>Want to see more of my work?</p>
+                    <a href="#" class="btn btn-primary">
+                        <span class="btn-icon">📱</span>
+                        View GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">
+                        About <span class="gradient-text">Me</span>
+                    </h1>
+                    <p class="page-subtitle">
+                        Passionate developer with a love for creating digital experiences that make a difference
+                    </p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" alt="About San Sam" />
+                    </div>
+                    
+                    <div class="about-text">
+                        <h2>My Journey</h2>
+                        <p>
+                            I'm a passionate full-stack developer with over 1 year of experience in creating 
+                            digital solutions that combine functionality with beautiful design. My journey started 
+                            with curiosity about how things work on the web, and it has evolved into a career 
+                            dedicated to crafting exceptional user experiences.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me exploring new technologies, contributing to 
+                            open-source projects, or sharing knowledge with the developer community. I believe 
+                            in continuous learning and staying up-to-date with the latest industry trends.
+                        </p>
+                        <div class="traits">
+                            <span class="trait">Problem Solver</span>
+                            <span class="trait">Team Player</span>
+                            <span class="trait">Creative Thinker</span>
+                            <span class="trait">Detail Oriented</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-section">
+                    <h2 class="section-title">What I Do</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">💻</div>
+                            <h3>Web Development</h3>
+                            <p>Building responsive and performant web applications using modern technologies.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Designing intuitive and beautiful user interfaces with great user experience.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">⚙️</div>
+                            <h3>Backend Development</h3>
+                            <p>Creating robust server-side applications and APIs for scalable solutions.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📱</div>
+                            <h3>Mobile Development</h3>
+                            <p>Developing cross-platform mobile applications for iOS and Android.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="skills-grid">
+                        <div class="skill-group">
+                            <h3>Frontend</h3>
+                            <ul>
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Tailwind CSS</li>
+                                <li>Next.js</li>
+                                <li>Vue.js</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Backend</h3>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Python</li>
+                                <li>PostgreSQL</li>
+                                <li>MongoDB</li>
+                                <li>Express</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Tools</h3>
+                            <ul>
+                                <li>Git</li>
+                                <li>Docker</li>
+                                <li>AWS</li>
+                                <li>Figma</li>
+                                <li>VS Code</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Design</h3>
+                            <ul>
+                                <li>UI/UX Design</li>
+                                <li>Responsive Design</li>
+                                <li>Prototyping</li>
+                                <li>Wireframing</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">
+                        Get In <span class="gradient-text">Touch</span>
+                    </h1>
+                    <p class="page-subtitle">
+                        Let's discuss your next project or just say hello!
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-intro">
+                            <h2>Let's Connect</h2>
+                            <p>
+                                I'm always open to discussing new opportunities, creative projects, 
+                                or potential collaborations. Feel free to reach out if you have any questions 
+                                or just want to connect!
+                            </p>
+                        </div>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div>
+                                    <p class="contact-label">Email</p>
+                                    <p class="contact-value">sangoyoyiwasamuel@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div>
+                                    <p class="contact-label">Phone</p>
+                                    <p class="contact-value">+2347 043 9080 003</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div>
+                                    <p class="contact-label">Location</p>
+                                    <p class="contact-value">Abeokuta, Ogun Sate 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="Your name">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project or just say hello..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span class="btn-icon">📤</span>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
